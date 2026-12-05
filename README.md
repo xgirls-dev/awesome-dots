@@ -11,9 +11,17 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 - **[Seven-Episode Haruhi Problem](https://github.com/xgirls-dev/seven-episode-haruhi-problem)** · Research. X Girls uses a Dot to run bounded superpermutation searches, verify partial proofs, and publish reproducible checks to GitHub. The minimum remains open. [Set up your own proof loop](workflows/math-proof-loop.md).
 - **[Dot Panel](https://github.com/graydeon/dot-panel)** · Companion tool. An unofficial framework for building a private, touch-friendly Dot dashboard in ChatGPT Sites. The source is public; the creator’s hosted panel is private.
 
+- **[Dot Link](https://github.com/YusukeIt0/dot-link)** · Wearable. Connects an existing Dot to Even G2 glasses for hands-free messages and optional location context. Requires the documented Mac and iPhone setup and custom MCP access.
+- **[esp32-dot](https://github.com/rsms/esp32-dot)** · Hardware. An experimental desk touchscreen for reading Dot messages, answering choices, and sending voice through a computer bridge.
+- **[dotline](https://github.com/okgrit/dotline)** · Developer tool. A small mailbox for handing work from a Dot to a running Claude Code session and reading replies. It does not depend on a private Dot API.
+- **[Meal Concierge](https://github.com/poisdahl/meal-concierge/blob/main/docs/dots.md)** · Household workflow. A Dot cloud-computer setup for meal planning and recipes, with separate instructions and limitations for grocery-store integrations.
+- **[Oposse](https://github.com/Telep-IO/oposse)** · Linux launcher. An Omarchy bar plugin for surfacing and opening existing Dot chats alongside other assistants.
+
 ## Workflows in use
 
 - **[Proof research in bounded passes](workflows/math-proof-loop.md).** Give the Dot one open case at a time. Save a reproducible checkpoint after every pass. Publish verified results to the agreed branch, and distinguish a case exclusion from a change to the overall bound. [Public example](https://github.com/xgirls-dev/seven-episode-haruhi-problem/commit/c3658f93d9f044d0a185b2cf689889e13fbf041c).
+
+- **[Bring your Dot into a shared call](https://github.com/emetwebstudio/dot-audio-guide)** · Author-tested audio routing for Windows, Discord, and Voicemeeter Banana. It’s a setup guide, not an installer or native Discord integration. Tell everyone what audio is shared and get permission first.
 
 ## Workflow ideas
 
@@ -22,6 +30,10 @@ These are starting points, not claims that a workflow has been tested.
 - **Find relevant places to list a project.** Supply the project link, audience, and fee limit. Have the Dot check submission requirements and avoid duplicates. Review any new commitments before submitting.
 - **Watch for a decision.** Give the Dot the submission or thread link, what counts as a meaningful reply, and when to stop checking.
 - **Turn a release into a test plan.** Give the Dot the tagged release and a comparison target. Ask it to separate documented capabilities from measurements it can reproduce.
+
+## Community resources
+
+- **[Dots Second Brain](https://github.com/AgriciDaniel/dots-second-brain)** · A dated, source-linked Obsidian vault about Dot setup, context, and durable notes. It’s a research reference, not an extension; recheck platform details before using them.
 
 ## Elsewhere
 
