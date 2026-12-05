@@ -13,6 +13,7 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 
 - **[Dot Link](https://github.com/YusukeIt0/dot-link)** · Wearable. Connects an existing Dot to Even G2 glasses for hands-free messages and optional location context. Requires the documented Mac and iPhone setup and custom MCP access.
 - **[esp32-dot](https://github.com/rsms/esp32-dot)** · Hardware. An experimental desk touchscreen for reading Dot messages, answering choices, and sending voice through a computer bridge.
+- **[dots-device](https://github.com/usedhonda/dots-device)** · Hardware. Experimental ESP32 firmware that shows Dot summaries and saves touch replies locally. Its documented setup sends answers back to chat through a private connection; it is not a public plugin.
 - **[dotline](https://github.com/okgrit/dotline)** · Developer tool. A small mailbox for handing work from a Dot to a running Claude Code session and reading replies. It does not depend on a private Dot API.
 - **[Meal Concierge](https://github.com/poisdahl/meal-concierge/blob/main/docs/dots.md)** · Household workflow. A Dot cloud-computer setup for meal planning and recipes, with separate instructions and limitations for grocery-store integrations.
 - **[Oposse](https://github.com/Telep-IO/oposse)** · Linux launcher. An Omarchy bar plugin for surfacing and opening existing Dot chats alongside other assistants.
@@ -21,6 +22,8 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 ## Workflows in use
 
 - **[Proof research in bounded passes](workflows/math-proof-loop.md).** Give the Dot one open case at a time. Save a reproducible checkpoint after every pass. Publish verified results to the agreed branch, and distinguish a case exclusion from a change to the overall bound. [Public example](https://github.com/xgirls-dev/seven-episode-haruhi-problem/commit/c3658f93d9f044d0a185b2cf689889e13fbf041c).
+
+- **[Hand off work to T3 Code and get the result back](https://github.com/EstKe/dot-to-t3)** · Author-tested guide. A Dot starts a T3 Code task and gets a completion event after its original reply ends. Requires a compatible T3 build and access to private plugins and events.
 
 - **[Bring your Dot into a shared call](https://github.com/emetwebstudio/dot-audio-guide)** · Author-tested audio routing for Windows, Discord, and Voicemeeter Banana. It’s a setup guide, not an installer or native Discord integration. Tell everyone what audio is shared and get permission first.
 
