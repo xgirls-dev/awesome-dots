@@ -1,0 +1,39 @@
+name: Share a project or workflow
+description: Show something you built with Dots or a workflow you actually use.
+title: "[Showcase] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sharing?
+      options:
+        - Project built with Dots
+        - Companion tool for Dots
+        - Workflow in use
+        - Untested workflow idea
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What does your Dot do?
+      description: Give a concrete example of the task and what came out of it.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup and boundaries
+      description: What access or inputs does it need? What do you still review or approve?
+  - type: input
+    id: link
+    attributes:
+      label: Public link (optional)
+      description: A repo, demo or write-up. Please do not link private chats.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Before posting
+      options:
+        - label: I have permission to share the information in this public issue.
+          required: true
