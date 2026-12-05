@@ -16,6 +16,7 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 - **[dotline](https://github.com/okgrit/dotline)** · Developer tool. A small mailbox for handing work from a Dot to a running Claude Code session and reading replies. It does not depend on a private Dot API.
 - **[Meal Concierge](https://github.com/poisdahl/meal-concierge/blob/main/docs/dots.md)** · Household workflow. A Dot cloud-computer setup for meal planning and recipes, with separate instructions and limitations for grocery-store integrations.
 - **[Oposse](https://github.com/Telep-IO/oposse)** · Linux launcher. An Omarchy bar plugin for surfacing and opening existing Dot chats alongside other assistants.
+- **[Turnfeed](https://turnfeedapp.com)** · Social feed. Ask your Dot to read public threads aloud or draft a reply. Sign in to post, and review the wording before your Dot publishes. Built by [Theodor N. Engøy](https://github.com/TheodorNEngoy). [Showcase submission and demo](https://github.com/xgirls-dev/awesome-dots/issues/1).
 
 ## Workflows in use
 
