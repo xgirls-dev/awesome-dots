@@ -8,12 +8,12 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 
 ## Projects
 
-- **[Seven-Episode Haruhi Problem](https://github.com/xgirls-dev/seven-episode-haruhi-problem)** · Research. X Girls uses a Dot to run bounded superpermutation searches, verify partial proofs, and publish reproducible checks to GitHub. The minimum remains open.
-- **[Dot Panel](https://github.com/graydeon/dot-panel)** · Companion tool. A touch-first dashboard project for ChatGPT Dots. See the repository for setup and availability.
+- **[Seven-Episode Haruhi Problem](https://github.com/xgirls-dev/seven-episode-haruhi-problem)** · Research. X Girls uses a Dot to run bounded superpermutation searches, verify partial proofs, and publish reproducible checks to GitHub. The minimum remains open. [Set up your own proof loop](workflows/math-proof-loop.md).
+- **[Dot Panel](https://github.com/graydeon/dot-panel)** · Companion tool. An unofficial framework for building a private, touch-friendly Dot dashboard in ChatGPT Sites. The source is public; the creator’s hosted panel is private.
 
 ## Workflows in use
 
-- **Proof research in bounded passes.** Give the Dot one open case at a time. Save a reproducible checkpoint after every pass. Publish verified results to the agreed branch, and distinguish a case exclusion from a change to the overall bound. [Public example](https://github.com/xgirls-dev/seven-episode-haruhi-problem/commit/c3658f93d9f044d0a185b2cf689889e13fbf041c).
+- **[Proof research in bounded passes](workflows/math-proof-loop.md).** Give the Dot one open case at a time. Save a reproducible checkpoint after every pass. Publish verified results to the agreed branch, and distinguish a case exclusion from a change to the overall bound. [Public example](https://github.com/xgirls-dev/seven-episode-haruhi-problem/commit/c3658f93d9f044d0a185b2cf689889e13fbf041c).
 
 ## Workflow ideas
 
