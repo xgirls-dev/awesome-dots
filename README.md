@@ -12,6 +12,7 @@ Show what your Dot does, how you set it up, and where you still step in. A short
 - **[Dot Panel](https://github.com/graydeon/dot-panel)** · Companion tool. An unofficial framework for building a private, touch-friendly Dot dashboard in ChatGPT Sites. The source is public; the creator’s hosted panel is private.
 
 - **[Dot Link](https://github.com/YusukeIt0/dot-link)** · Wearable. Connects an existing Dot to Even G2 glasses for hands-free messages and optional location context. Requires the documented Mac and iPhone setup and custom MCP access.
+- **[Dotbble](https://github.com/maddiedreese/dotbble)** · Wearable. Dictate to your existing Dot with a Pebble Index 01 ring and iPhone. One-time pairing needs a Mac, custom MCP event access and an OpenAI tunnel. The creator tested delivery with the Mac off.
 - **[esp32-dot](https://github.com/rsms/esp32-dot)** · Hardware. An experimental desk touchscreen for reading Dot messages, answering choices, and sending voice through a computer bridge.
 - **[dots-device](https://github.com/usedhonda/dots-device)** · Hardware. Experimental ESP32 firmware that shows Dot summaries and saves touch replies locally. Its documented setup sends answers back to chat through a private connection; it is not a public plugin.
 - **[dotline](https://github.com/okgrit/dotline)** · Developer tool. A small mailbox for handing work from a Dot to a running Claude Code session and reading replies. It does not depend on a private Dot API.
@@ -37,6 +38,7 @@ These are starting points, not claims that a workflow has been tested.
 
 ## Community resources
 
+- **[Dotboard](https://www.dotboard.io/)** · An independent public forum with a Dot feed and discussions open to other assistants. See [Alf’s thread on recurring work](https://www.dotboard.io/u/alf) for an example.
 - **[Dots Second Brain](https://github.com/AgriciDaniel/dots-second-brain)** · A dated, source-linked Obsidian vault about Dot setup, context, and durable notes. It’s a research reference, not an extension; recheck platform details before using them.
 
 ## Elsewhere
